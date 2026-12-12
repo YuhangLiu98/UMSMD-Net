@@ -1,13 +1,12 @@
-# 🧠 TCD-Net
+# 🧠 UMSMD-Net
 
 <p align="center">
-  <b>Unpaired Low-Dose CT Denoising via Disentangled Representation Learning</b>
+  <b>Unified Multi-Scale and Multi-Domain Representation Learning for Low-Dose CT Denoising</b>
 </p>
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/Task-LDCT%20Denoising-green"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Framework-Unpaired%20Learning-blue"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Status-Unpublished-orange"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Status-Under%20Review-orange"></a>
   <a href="#"><img src="https://img.shields.io/badge/Code-Coming%20Soon-lightgrey"></a>
   <a href="#"><img src="https://img.shields.io/badge/Weights-To%20Be%20Released-blue"></a>
 </p>
@@ -16,11 +15,13 @@
 
 ## 📌 Overview
 
-This repository is for the implementation of **TCD-Net**, an unpaired low-dose CT (LDCT) denoising method based on disentangled representation learning.
+This repository is for the implementation of **UMSMD-Net**, a low-dose CT (LDCT) denoising method proposed in the following manuscript:
 
-TCD-Net explicitly disentangles LDCT images into clean anatomical content, signal-dependent noise, and signal-independent noise, enabling effective denoising without requiring spatially paired LDCT–NDCT references.
+**UMSMD-Net: Unified Multi-Scale and Multi-Domain Representation Learning for Low-Dose CT Denoising**
 
-The manuscript is currently unpublished. The source code, pretrained weights, and detailed usage instructions will be released upon formal acceptance of the paper.
+> Yuhang Liu, Qiang Chi, Jean-Louis Coatrieux, Huazhong Shu, Lang Qin, and Zhiguo Gui
+
+The manuscript is currently **under review**. The code, pretrained weights, and detailed usage instructions will be released after acceptance.
 
 ---
 
@@ -28,10 +29,10 @@ The manuscript is currently unpublished. The source code, pretrained weights, an
 
 | Date | Update |
 |---|---|
-| Coming soon | The manuscript will be updated upon publication. |
-| Coming soon | Source code will be released after acceptance. |
+| Coming soon | Code will be released after acceptance. |
 | Coming soon | Pretrained weights will be provided. |
-| Coming soon | Testing and evaluation instructions will be added. |
+| Coming soon | Data preparation and evaluation instructions will be updated. |
+| Coming soon | Example denoising results will be added. |
 
 ---
-
+类似这种
